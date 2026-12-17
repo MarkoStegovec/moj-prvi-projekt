@@ -1,15 +1,18 @@
-# Moja spletna stran
-
-To je moj prvi pravi projekt na GitHubu – preprosta spletna stran, ki sem jo ustvaril za šolsko nalogo in učenje spletnega razvoja.
+# Metal Soča 2027 🤘
 
 ## O projektu
-- Namen strani: O izmišljenem festivalu podobnem Tolminatorju.
-- Uporabljene tehnologije: HTML in CSS.
+Spletna stran za izmišljeni tridnevni glasbeni festival **Metal Soča 2027** v Tolminu (23. – 25. julij 2027). 
+Stran je izdelana izključno z uporabo **HTML5** in **CSS3** (brez JavaScripta) in vključuje:
+- predstavitev festivala in glavnega odra,
+- tridnevni urnik nastopajočih skupin (Pantera, Kreator, Cannibal Corpse ...),
+- cenik vstopnic in praktične informacije za obiskovalce,
+- odziven dizajn za računalnik in telefon z lepljivo navigacijo.
 
 ## Kaj sem se naučil
-- Kako strukturirati spletno stran in jo oblikovati
-- Kako funkcionirajo spletne strani
-- Tehnike v HTML-ju in CSS-ju.
+- Pravilno strukturirati dokument v HTML5 (`div`, `table`, `ul`, `img`, `a`, `hr`, komentarji).
+- Ločeno oblikovati stran s CSS3 (razredi, ID-ji, sence, prehodi, `hover` učinki).
+- Ustvariti lepljiv meni (`position: sticky`) in spustni meni za telefon brez JavaScripta.
+- Prilagajati prikaz strani za mobilne naprave z `@media (max-width: 600px)`.
 
-## Nekaj zabavnega o meni
-V prostem času rad igram kitaro, bas kitaro in bobne!
+## Zabavno dejstvo o meni
+Ukvarjam se z glasbo. Igram kitaro, bas kitaro in bobne, ampak se sebe gledam kot kitarist.
